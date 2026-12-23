@@ -1,0 +1,50 @@
+{
+  "stage": "F2",
+  "verdict": "FAIL",
+  "leakage_label_flip_verified": true,
+  "leakage_drifted_units": 0,
+  "n_independent_outer_units": 395,
+  "higher_is_better": false,
+  "ci_level": 0.95,
+  "bootstrap_iters": 10000,
+  "advantage_vs_best_fixed": {
+    "mean": 0.190542,
+    "ci_low": -2.345463,
+    "ci_high": 2.093097,
+    "excludes_zero_positively": false,
+    "wins_ties_losses": "359W/0T/36L"
+  },
+  "advantage_vs_equal_weight": {
+    "mean": 20.533794,
+    "ci_low": 17.441459,
+    "ci_high": 23.297908,
+    "excludes_zero_positively": true
+  },
+  "placebo_checks": [
+    {
+      "placebo_name": "Placebo_1_Permuted_Contract_Labels",
+      "estimate": -0.37786122685737866,
+      "p_value": 0.35436456354364565,
+      "null_confirmed_p_ge_010": true
+    },
+    {
+      "placebo_name": "Placebo_2_ZeroCost_Symmetric_RankFlip_Null",
+      "estimate": 0.0,
+      "p_value": 1.0,
+      "null_confirmed_p_ge_010": true
+    },
+    {
+      "placebo_name": "Placebo_3_PreTest_Inflow_Trend_Balance",
+      "estimate": 12.420414343773412,
+      "p_value": 0.012146755095685888,
+      "null_confirmed_p_ge_010": false
+    },
+    {
+      "placebo_name": "Placebo_4_FarDistance_Spatial_Residual_Null",
+      "estimate": -0.003932667962010586,
+      "p_value": 0.1202879712028797,
+      "null_confirmed_p_ge_010": true
+    }
+  ],
+  "all_placebos_null": false
+}
