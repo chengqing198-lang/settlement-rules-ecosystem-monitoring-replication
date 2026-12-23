@@ -1,0 +1,369 @@
+{
+  "P1": {
+    "max_error": 9.094947017729282e-13,
+    "boundaries": 1458,
+    "pair_reversals": 6050,
+    "menu_switches": 2111,
+    "configs_with_reversal_no_menu_switch": 389,
+    "individual_pair_reversals_without_menu_switch": 500,
+    "threshold_checks": 198288,
+    "below_threshold_trap_states": 99144,
+    "counting_units": "One configuration per contract pair and (A,p) grid point. Each unordered option pair can reverse once per configuration. Legacy reversals_without_menu_switch counts configurations and trap_checks counts all threshold checks.",
+    "reversals_without_menu_switch": 389,
+    "trap_checks": 198288,
+    "F": [
+      0.0,
+      2.0,
+      5.0,
+      9.0
+    ],
+    "c": [
+      0.0,
+      0.08,
+      0.14,
+      0.24
+    ],
+    "d": [
+      [
+        0.0,
+        0.48,
+        0.64,
+        0.76
+      ],
+      [
+        0.0,
+        0.17,
+        0.71,
+        0.88
+      ],
+      [
+        0.0,
+        0.12,
+        0.29,
+        0.94
+      ]
+    ],
+    "rule": "G=N_i-N_j, N=A*(p*d-c)-F. Strict reversal iff incremental cost lies between gross gaps. Unique winner loses iff a rival beats it. S*=F/(p*d-c) for positive margin, otherwise no positive break-even."
+  },
+  "P2": {
+    "max_error": 2.220446049250313e-16,
+    "nested_Bayes_risks": [
+      10.625,
+      5.125,
+      3.125,
+      0.0
+    ],
+    "VM_coarse": 0.1048640281348483,
+    "VM_fine": 0.057999999999999996,
+    "VM_at_1": 0.09999999999999998,
+    "VM_above_1": 0.0,
+    "VM_source": "https://verra.org/wp-content/uploads/2025/05/VM0047-v1.1_Final.pdf Eq. 28 and section 8.5 eligibility. Two-sided 90% large-sample normal approximation (1.645) to the Student t procedure.",
+    "tolerance": "Bound in units per 100 true units. First reading exact, second signed. Grid spacing 20. Mandatory joint acceptance can fail. Error above tolerance alone need not imply emptiness for other grids. Payoff 1 minus 2 for empty and 1 for exclusion.",
+    "compatibility_checks": 88,
+    "tolerance_grid_total": 88,
+    "tolerance_negative_payoff_count": 48,
+    "tolerance_positive_payoff_count": 40
+  },
+  "P3": {
+    "max_error": 1.170175067954915e-12,
+    "cases": [
+      {
+        "kappa": 1.0,
+        "alpha": 0.5,
+        "signals": [
+          {
+            "mu": -1.0,
+            "a_star": 0.0,
+            "P_zero": 0.84,
+            "left": -1.0,
+            "right": 0.6799999999999999,
+            "signed_quantile": -1.0062666117017505,
+            "constrained_a_star": 0.0
+          },
+          {
+            "mu": 0.5,
+            "a_star": 0.49373338829824953,
+            "P_zero": 0.31,
+            "left": -0.010000000000000009,
+            "right": 0.0,
+            "signed_quantile": 0.49373338829824953,
+            "constrained_a_star": 0.49373338829824953
+          },
+          {
+            "mu": 2.0,
+            "a_star": 1.9937333882982495,
+            "P_zero": 0.025,
+            "left": -0.010000000000000009,
+            "right": 0.0,
+            "signed_quantile": 1.9937333882982495,
+            "constrained_a_star": 1.9937333882982495
+          }
+        ],
+        "CVaR95_clawback": [
+          1.9999127429183248,
+          0.33032016563013755,
+          0.33032016563013755,
+          1.0
+        ],
+        "CVaR95_asymmetric": [
+          2.2656380692445683,
+          3.7226329340554263,
+          2.265638069244568,
+          0.005
+        ]
+      },
+      {
+        "kappa": 2.0,
+        "alpha": 0.3333333333333333,
+        "signals": [
+          {
+            "mu": -1.0,
+            "a_star": 0.0,
+            "P_zero": 0.84,
+            "left": -1.0,
+            "right": 1.52,
+            "signed_quantile": -1.4330203305877187,
+            "constrained_a_star": 0.0
+          },
+          {
+            "mu": 0.5,
+            "a_star": 0.06697966941228128,
+            "P_zero": 0.31,
+            "left": -0.010000000000000009,
+            "right": 0.0050000000000001155,
+            "signed_quantile": 0.06697966941228128,
+            "constrained_a_star": 0.06697966941228128
+          },
+          {
+            "mu": 2.0,
+            "a_star": 1.5669796694122813,
+            "P_zero": 0.025,
+            "left": -0.010000000000000009,
+            "right": 0.0050000000000001155,
+            "signed_quantile": 1.5669796694122813,
+            "constrained_a_star": 1.5669796694122813
+          }
+        ],
+        "CVaR95_clawback": [
+          3.9998254858366495,
+          0.6606403312602751,
+          0.6606403312602751,
+          1.0
+        ],
+        "CVaR95_asymmetric": [
+          3.9998254858366495,
+          3.7226329340554263,
+          3.0201959579172684,
+          0.43
+        ]
+      },
+      {
+        "kappa": 2.5,
+        "alpha": 0.2857142857142857,
+        "signals": [
+          {
+            "mu": -1.0,
+            "a_star": 0.0,
+            "P_zero": 0.84,
+            "left": -1.0,
+            "right": 1.94,
+            "signed_quantile": -1.5607030318750832,
+            "constrained_a_star": 0.0
+          },
+          {
+            "mu": 0.5,
+            "a_star": 0.0,
+            "P_zero": 0.31,
+            "left": -1.0,
+            "right": 0.08499999999999996,
+            "signed_quantile": -0.0607030318750833,
+            "constrained_a_star": 0.0
+          },
+          {
+            "mu": 2.0,
+            "a_star": 1.4392969681249168,
+            "P_zero": 0.025,
+            "left": -0.0025000000000000577,
+            "right": 0.014999999999999902,
+            "signed_quantile": 1.4392969681249168,
+            "constrained_a_star": 1.4392969681249168
+          }
+        ],
+        "CVaR95_clawback": [
+          4.9997818572958135,
+          0.825800414075344,
+          0.825800414075344,
+          1.0
+        ],
+        "CVaR95_asymmetric": [
+          4.9997818572958135,
+          3.7226329340554263,
+          3.25511567154373,
+          0.555
+        ]
+      },
+      {
+        "kappa": 3.0,
+        "alpha": 0.25,
+        "signals": [
+          {
+            "mu": -1.0,
+            "a_star": 0.0,
+            "P_zero": 0.84,
+            "left": -1.0,
+            "right": 2.36,
+            "signed_quantile": -1.6823779417884337,
+            "constrained_a_star": 0.0
+          },
+          {
+            "mu": 0.5,
+            "a_star": 0.0,
+            "P_zero": 0.31,
+            "left": -1.0,
+            "right": 0.24,
+            "signed_quantile": -0.1823779417884337,
+            "constrained_a_star": 0.0
+          },
+          {
+            "mu": 2.0,
+            "a_star": 1.3176220582115663,
+            "P_zero": 0.025,
+            "left": -0.020000000000000018,
+            "right": 0.0,
+            "signed_quantile": 1.3176220582115663,
+            "constrained_a_star": 1.3176220582115663
+          }
+        ],
+        "CVaR95_clawback": [
+          5.999738228754975,
+          0.9909604968904128,
+          0.9909604968904128,
+          1.0
+        ],
+        "CVaR95_asymmetric": [
+          5.999738228754975,
+          3.7275088286281246,
+          3.43729168113708,
+          0.68
+        ]
+      },
+      {
+        "kappa": 3.5,
+        "alpha": 0.2222222222222222,
+        "signals": [
+          {
+            "mu": -1.0,
+            "a_star": 0.0,
+            "P_zero": 0.84,
+            "left": -1.0,
+            "right": 2.78,
+            "signed_quantile": -1.7637772438495225,
+            "constrained_a_star": 0.0
+          },
+          {
+            "mu": 0.5,
+            "a_star": 0.0,
+            "P_zero": 0.31,
+            "left": -1.0,
+            "right": 0.395,
+            "signed_quantile": -0.2637772438495225,
+            "constrained_a_star": 0.0
+          },
+          {
+            "mu": 2.0,
+            "a_star": 1.2362227561504775,
+            "P_zero": 0.025,
+            "left": -0.010000000000000009,
+            "right": 0.012499999999999956,
+            "signed_quantile": 1.2362227561504775,
+            "constrained_a_star": 1.2362227561504775
+          }
+        ],
+        "CVaR95_clawback": [
+          6.999694600214137,
+          1.1561205797054817,
+          1.1561205797054817,
+          1.0
+        ],
+        "CVaR95_asymmetric": [
+          6.999694600214137,
+          3.7654235349966454,
+          3.5838497157482805,
+          0.745
+        ]
+      },
+      {
+        "kappa": 4.0,
+        "alpha": 0.2,
+        "signals": [
+          {
+            "mu": -1.0,
+            "a_star": 0.0,
+            "P_zero": 0.84,
+            "left": -1.0,
+            "right": 3.2,
+            "signed_quantile": -1.850584864668385,
+            "constrained_a_star": 0.0
+          },
+          {
+            "mu": 0.5,
+            "a_star": 0.0,
+            "P_zero": 0.31,
+            "left": -1.0,
+            "right": 0.55,
+            "signed_quantile": -0.3505848646683848,
+            "constrained_a_star": 0.0
+          },
+          {
+            "mu": 2.0,
+            "a_star": 1.149415135331615,
+            "P_zero": 0.025,
+            "left": -0.02499999999999991,
+            "right": 0.0,
+            "signed_quantile": 1.149415135331615,
+            "constrained_a_star": 1.149415135331615
+          }
+        ],
+        "CVaR95_clawback": [
+          7.999650971673299,
+          1.3212806625205502,
+          1.3212806625205502,
+          1.0
+        ],
+        "CVaR95_asymmetric": [
+          7.999650971673299,
+          3.8033382413651666,
+          3.7087268578886703,
+          0.8
+        ]
+      }
+    ],
+    "lambda_grid": [
+      0,
+      1,
+      201
+    ],
+    "buffer": 1.6695925772881872,
+    "constrained_optimum": "a* = max(0, F^{-1}(1/(1+kappa))). For signed outcomes, the lower quantile clipped at zero is checked against zero and every positive loss breakpoint.",
+    "convexity_assumptions": "CVaR convexity is verified on the buffer grid under a nonbinding issuance floor and affine gross revenue. This check does not extend to clipped issuance or a net-revenue frontier.",
+    "model": "Y is nonnegative credited quantity. Minimize E[(Y-a)+ + k*(a-Y)+]. Lower quantile selects zero at equality. Independent buffer example uses one-sided order statistic 191/200 and forecasts 2,3,4. Revenue is gross issuance at unit price. Tail vectors report start, end, minimum, minimizing lambda. Net revenue after clawback is concave."
+  },
+  "P4": {
+    "max_error": 3.552713678800501e-15,
+    "thresholds": [
+      0.3888888888888889,
+      0.6923076923076923,
+      1.8
+    ],
+    "option_value": "V_abstain = [min_m R_r(m) - D_r(Abstain)]_+",
+    "single_alternative_scenarios": 305,
+    "denominator_condition": "Delta_D^+ + K_- > 0",
+    "verification": "Each scenario checks one entry action relative to abstention. Entry is selected at equality. The value is ex ante.",
+    "rows": 305,
+    "identity": "Forced net gain = (pi-pi_star)*(D+K). Ex ante option equals the positive part of forced loss. Threshold above one means always abstain."
+  },
+  "max_error": 1.170175067954915e-12,
+  "tolerance": 1e-10,
+  "elapsed_seconds": 0.8351467999164015,
+  "scope": "Illustrative finite verification, not a universal proof"
+}
