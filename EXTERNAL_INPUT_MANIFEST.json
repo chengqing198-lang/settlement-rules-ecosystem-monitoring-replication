@@ -1,0 +1,1939 @@
+{
+  "schema_version": 2,
+  "doi_registry": "DataCite",
+  "doi_records": [
+    "10.5281/zenodo.6612040",
+    "10.5281/zenodo.25378971",
+    "10.5281/zenodo.25380924",
+    "10.5281/zenodo.25381900"
+  ],
+  "public_redistribution_status": "The archive includes the derived inputs needed for offline verification and NEON reconstruction. Water settlement and trend replay use the public ResOpsUS daily CSVs. Raw-plot CPU refitting uses the two original-source GFB3 Parquets and bundled frozen predictions. Fresh upstream neural retraining uses those same two Parquets and initializes new weights from random seeds.",
+  "inputs": [
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1001.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "be025b7420e56bce9c5fa371bf8263d6cd3d84a4b9b7b0b8e969738e0687bf10",
+      "bytes": 620644,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1003.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "08cfef4de0021cfa5d1078d456eca80c5bf358dbf7fa4701cf2dba76fdb7298b",
+      "bytes": 631987,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1006.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "3b982a59a3d09ae10d6c848c5e20ad23a0d009373d1460d2fd87807ee4750813",
+      "bytes": 847917,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1007.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "4182bf56e05ec373b021d367dadbed19669f4c9dcd25bda5faae35e4e62b4bb4",
+      "bytes": 636115,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1017.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "244cab3080c8825a4eb6e5cc29b48bacdf0df4fb0e6f0fdf855d5917866a8ea2",
+      "bytes": 1639170,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1020.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "a44b9f3597c68465928dc29185a5e61169db438b316e82db0a12fca87f5bcc96",
+      "bytes": 612536,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1021.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "545abd35d67cbb83becff6971939788f5b3350ec2238af16cf431dcf806973bc",
+      "bytes": 635111,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1023.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "ccfb70b6f3cf12b528d238bf8590fde89d523a545bf4d3412745123f0747c752",
+      "bytes": 667077,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1026.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "35b1853c25176efdb2e5467e4f4c49b455f96b0247b31846a0e02082e19f5ac3",
+      "bytes": 1555904,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1027.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "e107325f4355e868b0c2c0ffdea814eb0396b4ed177e554daa3f042eb3f1a752",
+      "bytes": 603419,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1028.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "8e3d68d47a0b7aaabd4f5ec6aabcd942bef0a97294934dd7ae26f93a3de2ae83",
+      "bytes": 605029,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1032.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "1803adc8767160787bcb8e9be0d27fc13dcab384571958035571c259d9dc6aae",
+      "bytes": 654135,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1033.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "50ac5bcd40ab7a27f37cc734c39bca2257e1233ff0e923e50627d95ee2c1d368",
+      "bytes": 1442147,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1036.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "482a79f2e35db603126f34353e297e72d5af9cb0f3e653cb2e821b53ca6256f5",
+      "bytes": 1654263,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1042.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "e65f8b4df732925158fc8deb8cad55b3b71bed092f477ae90640ea7293bc040d",
+      "bytes": 1627887,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1048.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "118568192f79611afca18581c98dfe757576818ae991e200292a74530643b89b",
+      "bytes": 674422,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1051.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "efecf7f3aae576e62b3d88b95ba590dc2cc016104fd3e10b4a3c0a227cf2e03c",
+      "bytes": 253464,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1053.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "0b2f341a7b07f7d3a1ff15541ca64fec0250ce1b6ee516bfd32788b935cd63e3",
+      "bytes": 613490,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1067.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "b6524d30311899f1bd207a65a0ef895fe6377bcb6d98432a62d83217bfcf7c66",
+      "bytes": 1464510,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1070.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "afe2fe88f1e014bebc875664ccad0565fdfe32cdeea217c08f1fb8ce126712f3",
+      "bytes": 362287,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1075.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "efa71363a534845663857371d4bb2d4daf715d03a03049a7b47909f37ebc5ae9",
+      "bytes": 268700,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1084.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "8d4269eaf567b76204e8737aa604e967ab5f7dbb4768a555321ff3438049e590",
+      "bytes": 1491628,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1086.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "5118866cd7ebf414ca1488f662d7678c92fd99bff29d26d297186152b0d57640",
+      "bytes": 1031414,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1092.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "1d4eca9918648e50fe3fcba6bfbc56849b76792fb95c289f9d8ca38473abf7f4",
+      "bytes": 1580477,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1093.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "5a6ac713fce1cb2595df77e296b545adef4e41cf60ea3c230939d72da3b7b122",
+      "bytes": 635553,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1101.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "df830eab6f5a232b203854ed700130ec0c806a9f753ddb0ec0009e221899b54f",
+      "bytes": 905520,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1112.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "8bd8b17f66137e6a7e2ec0e0b83bec4ecb98f0f96b0a4fb50e53a1d455d4e984",
+      "bytes": 991110,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1120.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "3cc348e01971058486bce82a0090d28a099866823a5f9f67b54b5b2c4a164fe6",
+      "bytes": 605876,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1121.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "0bd8cd4046a295bb408cad0312685fdb31ee80722de3ad9170f07265df24935b",
+      "bytes": 780591,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1122.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "d694e0eba02ac30618a0005c5e21a265a500435ce80dcf76d1b36b5640aab4bb",
+      "bytes": 941391,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1124.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "2c4afc8b238eb1ecc02628ba92a77b6d6acf363db99443a6679b7ed9c5b20206",
+      "bytes": 572367,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1125.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "0bd8cd4046a295bb408cad0312685fdb31ee80722de3ad9170f07265df24935b",
+      "bytes": 780591,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1127.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "c95f4d9644baa9e85fbd196cc67bed6ad9c0a89d1ae9082b9214b57e781d3c9d",
+      "bytes": 657718,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1128.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "3d5313ed9b4bec6978d3cdf83baa3e065a92bc4e00cb21e7493af15428b8c8d2",
+      "bytes": 409331,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1134.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "8d4ef39ebe639b53ef9111948ce024edd14cc187b27c205ba9e0e156381eec3f",
+      "bytes": 606804,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1144.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "ece7ca50c16f495ebc060fe9459fb19dddd49efca4a35b008419be4dc659e5bb",
+      "bytes": 508285,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1151.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "406d0f0cce6378bfdd5923275b4c00e425e4261b70d8783cadf86ebfcd5393eb",
+      "bytes": 496040,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1170.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "c3dbe1845d789fd228b49b2122b0f9bf5930d31e3975887f1e60b28bf1a33b8b",
+      "bytes": 940250,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1192.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "4506a1a7784a8f68e2d7371ce45466a9becc6149102db6e1f34fc6f53b9050ca",
+      "bytes": 1337496,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1197.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "9c6b9363f85c4813f725471f093af675616a4222ab8a474e420c0f5debbcb66a",
+      "bytes": 524726,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1207.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "7417f08b18b4f4b4b6af651f8c95af5cfaaf51b8549d567bb6876cdd36868869",
+      "bytes": 730690,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1237.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "7cfde254a6da722bcb6081a5583f0f9697b9cceb7c2c5ff7bfef0d1b6af2067b",
+      "bytes": 847250,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1249.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "a710d07d41443dafb6c180146067909ba57e84a09d0b0ac6260d9abadfb2e593",
+      "bytes": 958217,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1254.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "3ad08dde429703ede693bded6173da22e9f69b59b3ebfe9e9b7150886862ab51",
+      "bytes": 766258,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_132.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "9a389178732e6713167fdd93505ae3763da606f3820d8dedd9fb5e89bfdbb143",
+      "bytes": 976275,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1585.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "486e7a2fba06bfab67a3ece39dc811b3327e7adfce5735c6f6f96b35f3606183",
+      "bytes": 414550,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1586.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "b3047c3e3caf4b9d2edd2e8497ac6e663bc42a1f5011d8c462e06befd7d448b6",
+      "bytes": 701601,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1587.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "a77f30a83d33916208a14b548d828a280ae04957ae48b9884013f4759a107330",
+      "bytes": 725093,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1592.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "39152188136ef9ac80b094894c73ad1bc58aad6373d183b0f1d66b3d38546aaa",
+      "bytes": 719108,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1595.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "373b13f558ad872da8061f2838f7c3aa4f155e4c18cb39a4c2ac25287cc4a7ac",
+      "bytes": 822718,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1600.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "c93986ac591b7cbfd0eb0905f1c42ee82139ddaa40a3c1299e8e496603c7068f",
+      "bytes": 1382332,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1606.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "d859a6c71a78759cc74339e387ff69cba9254b065dd7797c9dc8c56f9c8fbd1e",
+      "bytes": 793557,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1615.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "a090772029eb99fb7b6d686a543d9364b0989b068eb5a7e742141d5497ae866c",
+      "bytes": 407197,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1617.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "8a49d1f2999e4c011eff8543645972e36f077a6571b800dabc47f324c1dde495",
+      "bytes": 791503,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1619.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "f7731ed9e2fa5cd2cf4e8e31dcbcb282ada5daa0dfc1d614d965d4ea245db5e1",
+      "bytes": 793976,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1620.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "bc73051806a211fd14736a9edca78793a66df9f6bb2e3ba9de5ce761110a9fab",
+      "bytes": 793562,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1631.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "5d72c06ca9f98bfdc2cf66f667fbd7b3a3ead493e88d8028fd34f48b34d208f9",
+      "bytes": 816670,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1634.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "b59c8f7c709dbf59ec4946de4679d021b1abb227f491539200f57ef05525b102",
+      "bytes": 777539,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1636.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "a30f3ccabd6c57ee210b7371da9771501c64987eba1ddf1e0dc76558d2508dc5",
+      "bytes": 797206,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1645.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "87fd6b43866e4623a88a7d4d65cd8310b410beb002cfa5da5e2395d2b980a21a",
+      "bytes": 791539,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1650.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "9e8867852ff68938f509b53b2c51c3e83bd756c3282db1a603ae009e93229297",
+      "bytes": 784634,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1654.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "a52297a7ccfa2ab4c3d23849b8005e4ea55ab315c7225e0a9d4ca5964f95c23f",
+      "bytes": 887769,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1655.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "a8125774ef10b3b88678709ea8494a88a27259aa6accc30ce1d6f2b6ce6d5859",
+      "bytes": 579138,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1656.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "d104491ac731b86a4d89e57e6a791adfe0124dc5c4aac65468f8b85e3440a7e2",
+      "bytes": 638649,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1683.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "7a03d14c5ec8776164ccc015fc255d00ba61916e6842d95718f948a1360e17cf",
+      "bytes": 576807,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1691.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "0174df28d9aa633db6d31d66345f5aa31b1a9f3bc3e40f7df1b0f0810b80967c",
+      "bytes": 568874,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1699.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "c96c0887dc6a5db62e2fab0bd0bb503596e637e26630568d9db8468bfc921a13",
+      "bytes": 843724,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1703.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "5c1cf964a36835832ee9932a96d0d6ba321c6c8cc7212ffe446b24a671cb87c2",
+      "bytes": 572933,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1706.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "9f4ada572cf2ca7fd88b3451a68c69791163fbacefcdfaed8a6d4b7ad2e2eec3",
+      "bytes": 791727,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1707.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "be01f8e42a56d8b0c435d3b594225bb351c9e0a85c61bd7222eaf5123f619e78",
+      "bytes": 719106,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1709.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "a790f0007ad89ad1f3201d2cc1f31529776971d9c1aa5da915bc0a19a4735eed",
+      "bytes": 775475,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1712.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "8c1de06898f61d9a62873e5e6200f334e7b16c3c8a709213b5422d8441b12735",
+      "bytes": 662714,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1713.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "195c0141af1751dc07b11133d944a15d4a31448c720e623f10548e85faf5a49b",
+      "bytes": 1261108,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1714.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "94d45d912495a07f157920fe9898c4e4abd0874c6e8467073a9b0785823c5891",
+      "bytes": 643317,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1718.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "5d1ac1b6c6700afeaa4011220180b33975e6ed5d21f1bde4d987decaeffac897",
+      "bytes": 520544,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1723.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "01ee3210cfc2adf9cbe1b0a16b5eb86564c47c5498bea6779ae95bb8be1753d4",
+      "bytes": 486955,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1726.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "47066b8ad3ea432edc9c2e46eeb8de17cc5197b71a04bdb71628263b31172af0",
+      "bytes": 800038,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1733.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "d74c8026f7d6ac831d825dc9bf2e69c50ca94e9eb06dbc5afaeb74cd1526369c",
+      "bytes": 565108,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1735.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "681920591d21fcdf6816dd396d9de742a7417d052d8f61e43545e9ae151ce7c2",
+      "bytes": 705627,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1739.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "e419832b3316cf3260329339817c5993bed6c9d0396fafd94e94856e829f8c00",
+      "bytes": 805541,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1740.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "b59c8f7c709dbf59ec4946de4679d021b1abb227f491539200f57ef05525b102",
+      "bytes": 777539,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1741.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "ca6ed43c58782d76cdf3715c0146e849ddaf1d9dc4b68df4835b2b2e829bfd19",
+      "bytes": 700354,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1742.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "04c6e2324907d9bde01c46bcf575f06258b2b36300c0d0551bfd17016b1cc0c1",
+      "bytes": 762383,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1744.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "694cf08eceb904f57b7a34ea159f2d22dcb8d5248cac3faa4937350969c4c142",
+      "bytes": 601050,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1752.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "62d14128294a21f531502c9d4a77f8b99e23dc8d90e04f5700a26489a57f66b1",
+      "bytes": 969196,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1753.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "bd19aac71710549fbeb8fb3e219a00188a9a05b64b2d9ad56a9250dc99268db1",
+      "bytes": 1323227,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1755.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "e42e75371809baffc764abc09e68c1dcfb1a721039e51f0470f5980043a62cc4",
+      "bytes": 822917,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1761.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "8ccb1d6e5bfbd115892cf298e6f8fb22af9c64bb6f0ab48c4e2bb21bc13f2ecd",
+      "bytes": 1109096,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1768.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "5cdca50258e2a19ff7330b3bb2dcad277dab4c26cf106d9359a72c9cc6148403",
+      "bytes": 1084879,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1776.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "727ef5083b92e802529e7f750263cb33c12707b862ca3c8407ff77f38f497912",
+      "bytes": 887386,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_182.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "c6e1a2ad8714650e84d7f6888878f2debd1e18a20920ddcc3b9db040df7e9eb0",
+      "bytes": 991767,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1848.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "c89610887d65a8fe8ad02ba67200e363c07ddc0391c99a34c38c7550427faff2",
+      "bytes": 994704,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1851.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "d1ceb849261981af4e4dbd5e0284a507720139785f744822a0d4b91c020c76fc",
+      "bytes": 943746,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1864.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "1a425e742e2348ff344eaf63b318376e73443dc1ef060c964677eef6f4fbf6cd",
+      "bytes": 941552,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1869.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "b1af4c1b1f8c62dc4ca0ace72bafd90166dedc041240e4ea1c8a020cc70689db",
+      "bytes": 956754,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1879.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "25001c13895c038d60323caa08a338cf06b166c8a4c8aba55788a1e66c3c469d",
+      "bytes": 1204126,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1883.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "ea64a4a2fb959f7bc4d92660f2379a4319f521b5047a05e8da4c0a1163914886",
+      "bytes": 1062060,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1910.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "d85d6659b31c450bacc7865a5da85d694e4ed9e1f5f88c7798f0b10609902f3e",
+      "bytes": 845412,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_1916.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "978b23213fdeff2311126aceb8e23fd0b739f22d93743d50165bc08b03c6fe3f",
+      "bytes": 891684,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_2188.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "64de77d3e906aea0849e74da5e5b79ebd857b7ba5f7fdff10dce446f79ca020c",
+      "bytes": 273674,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_292.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "07c47f6f14c4e59794036b13311c0424daaa0e6cdb9def3867e2d549967aeab4",
+      "bytes": 1501415,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_297.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "58dbbea424810724ec8470a838b512b9f8b7ac4ba2e7124550a039fc6a23fc79",
+      "bytes": 689429,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_300.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "e776e88e10aa4ad5414be3195e10dc8f8968e31402b276ae1163abdd51667009",
+      "bytes": 1016043,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_307.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "f46b1a55008c3c798df63e2b6821004d4742713ce8740f8d8915cd603ee4bf64",
+      "bytes": 1349702,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_310.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "068f13eff6a4648cd08411eb12819c1cf53db1d1e059746da97c6ce45c68e64c",
+      "bytes": 816807,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_316.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "7921b4eaad5c5e2b263815017e469c3f05389e8eda25e3567655e553218b1b5e",
+      "bytes": 315685,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_319.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "6bc3be8163a15a67a4d3b5572927dc2e869679227efe245e09420248ea087bb7",
+      "bytes": 1405515,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_355.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "6e932911d131884b967ad4aabb419e84fc2828aa2a0a199696c177cf084b213d",
+      "bytes": 914925,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_362.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "722f604ed49e04e8569de722f953ca37de496738f73e365bc106b82a586a7830",
+      "bytes": 882902,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_364.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "f1bd2fedc6a1a129c04dd59d22a4c30f0da6904d9dd2d3c126566b63feea26ec",
+      "bytes": 527726,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_368.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "4c584b42594f351ee7f7d0214cdf0a15194e0f679ad55f4f595a5782a7dd5db5",
+      "bytes": 504132,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_373.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "b778e7fa929bfd18bc39a2ded60107bb0cee7b5aea1b45401a76125985562de3",
+      "bytes": 1100423,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_374.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "d8a353993cf4a1bb101531778ac46d62a96bab40043a9696fa718f3aa6b3fde2",
+      "bytes": 738938,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_384.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "76166e0a03cbcb4bbb518c7d2f35130dabd2b5b888bbdfcef0f86662c505c6e8",
+      "bytes": 789069,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_391.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "a5ff2ce1dee81ceb74b4d9a5e477dacbe2c1fdc8efd5094b5f2a44b95814d3b7",
+      "bytes": 756978,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_393.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "0e6561a9ad744db8648797c7c6282b013f2238802fdc94174fbc597cdbdfffce",
+      "bytes": 1548653,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_41.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "aee5d11882f6394b6ade8331a8d349b6134748c88ccb3c49f80d5830a5a2dd10",
+      "bytes": 783066,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_415.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "7b61c1b2f100365faffe72fdf280b69ab814299a2694d7382e4f7c94e674b543",
+      "bytes": 1202347,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_416.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "b0809bc7cbd6bb3b7d65522ec149a0ce7293d2a9bb01ab0274ea49841d94c34d",
+      "bytes": 1211411,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_42.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "efc23688164e5d12f833bf48c667534bb37fa707d36e3eb8ce5bd7d13c87e9d6",
+      "bytes": 776447,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_421.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "1f7ae45e6430b7743f5bfbefadc46f459fec215f6a1457cea364adc7a7b1cecd",
+      "bytes": 1213261,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_423.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "fa440d154e1b64ecf4416a052eed2363aaef52a5e3445211a881df1cad213665",
+      "bytes": 916347,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_445.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "d70b46752a9dbbdf8b8706c55ca8ba45469b17263e77d81eec5dfc7c3bb4d009",
+      "bytes": 679883,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_448.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "36001a78ff22cc25d46f23b0483587a8a6b48858266b0a2bfa24caca649ed135",
+      "bytes": 572182,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_449.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "c268812a6bb2909ebbbab69c899691f0c15035b985d45ef633d306278a4cde5a",
+      "bytes": 822594,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_451.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "d0bd64a6aa1157d7dc6251846ce55bcb6ec44afc915e4cfabeee8f6976c15225",
+      "bytes": 959036,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_456.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "24aa965b893204f48ddd17daf6ddf4505a557f5644a2d3cbff5584b4974ff46f",
+      "bytes": 796024,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_467.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "08bfa9e956053f65f6d8c08052c132665bd1a530060246fc0e4fac0144ac9221",
+      "bytes": 438157,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_470.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "5f42263416f95136493c4280372d6671d3824c1bf52978f9d1eb5bd833f483d8",
+      "bytes": 474064,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_477.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "33cbf796c214b33cf3a283856e903e0cb28c3d1ff8fcadc426762eea8dd8c990",
+      "bytes": 1058702,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_488.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "1e41f2560a65763155f1d99051c7aebe7baa9d2b4cd6dc429b294c7796e220b5",
+      "bytes": 793789,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_497.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "cb59c1dc6870bd98df701fcae4dc4224f711772c32866d39d15b9a61708a9a9d",
+      "bytes": 947634,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_502.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "ab94f92fc0838d9562143337739817808198e492a66fd870c5865b991c848f47",
+      "bytes": 1053293,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_505.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "f12c08cb2e612058a50437b77f9decd815d9c8351f5c6454cca427c924a54a2d",
+      "bytes": 742111,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_507.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "a2ca517b9a50f3f6bee8eb743415e6b5455776e001b56a711fe6a6c03bd85e47",
+      "bytes": 584839,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_508.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "9cece3b34a8d835d2ce2d6e13ebfcc8f5af018f0e4c6dd04617242e908921739",
+      "bytes": 459811,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_509.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "f7592ccceff508abc1724e227c471eadfa9e8f30bac89303415ff29fafe33b11",
+      "bytes": 891605,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_511.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "3122d50d1643a05f4514e84d1e9419431a76bb7d58dcb043193ae52c4472f5fe",
+      "bytes": 677689,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_517.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "7f93bced6a200133df648377e1956f6a6421105a8dff3aa12556bc30e6c1e04c",
+      "bytes": 780945,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_522.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "88d056aef591b04739a290ffcb85f406bdbfdc4a2ba7f9ed517dd60f9c422b00",
+      "bytes": 974776,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_524.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "78ae238678287fed40110f1f09ffa513e50ccf39ce4877a94c3dc6d907a2c2b1",
+      "bytes": 515945,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_529.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "574b51328be915ea4412906d03da574e8a3e16e395b07477ce2e0c51bb8b415e",
+      "bytes": 905406,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_530.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "7638300ba0c12348bda887bab9b48901347fcc26be0acb5cea42bfeeef5592c7",
+      "bytes": 400760,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_531.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "840b1a59ecfb6bbc3b319d68abd07424491098476c878cc6982ff1bdb49e6f9f",
+      "bytes": 645126,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_536.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "af527532ec2ff26f3f7828e7d0b6e4e28e323670094528bfefc2d680acf11755",
+      "bytes": 951258,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_541.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "0dd13c054bb8638e4adbb8048dceab9999074e853ff4b73af8bfb448a34fe5cc",
+      "bytes": 877294,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_542.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "aedd51c7b752511fb73a94f0e5807f0bfd378f86862f92d783a714d6b19205a4",
+      "bytes": 840031,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_549.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "a8a4c828ace181d62027bf698d50a6bd570f08290dc5e9324feda04aaba20a73",
+      "bytes": 740387,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_55.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "b2753f48da4102d399dba60fc9201cfd7fc17fc75ab2ebfd088efcff1f06fd42",
+      "bytes": 752266,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_567.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "5d61e8160af9fdca6e5320c73d28e4d9ed503873a2edf17e4d56c06e562d9c1d",
+      "bytes": 578303,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_57.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "583d5136f9c99f8ef1b273098e439764c1946f1d916bce23ca086f80a4f3ad0b",
+      "bytes": 758625,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_574.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "64025ba65f3851350ac0220beef964bb767c5de56f073162df3a332e72bd81ae",
+      "bytes": 866275,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_575.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "dce1cba4be454e79ae6ebcb300349870bccb88fa2e61f67f62426d238b38d67d",
+      "bytes": 1238992,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_595.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "6c20ace878cc654068325d8e709deca507f44a06fbd58a582e7ab84526c66c4f",
+      "bytes": 477900,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_597.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "146f5015edab2673d46f0f95d071397601105682edc1be367f41493f23f0ee3a",
+      "bytes": 1021307,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_60.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "38c7f15cfff629c8c83878fde49e2465c244d3f974baca3639ca52987397aae1",
+      "bytes": 734581,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_601.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "6003b1cb90e43a935d6076ac8c7e9ea0071e8fb78f6ebfef780807199fc2204b",
+      "bytes": 966746,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_63.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "dfb9b11d2c8c77fbea1800552bc0654c197558dfaf54d4dc7f532670e797d97c",
+      "bytes": 763622,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_7311.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "12d71b708d9a908b4d43029635118fbb0c71fc7270f2dfd6e573e70968a594fe",
+      "bytes": 573010,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_7313.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "47be40abfda7d6a34276ef55f7e34bc284b881383e401917b0b0e68323bb020f",
+      "bytes": 1126887,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_7318.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "913c57f79e44e527827406afd8c0734da1f3b84a199c553da0a9cf7dc414d2c9",
+      "bytes": 854691,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_753.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "a63740cbc441bd70efacc0265c7577cf4f54c343dc157be92f86108eed730a53",
+      "bytes": 1120305,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_758.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "1a9575a427f07bce8661603dd449800c81612defe1755deacf58b06c2b6f2877",
+      "bytes": 2001627,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_768.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "a15ef4b42d6df3aefea91a61c53082b23cccf971bcb7c49ec07d68ce673bcefb",
+      "bytes": 1838545,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_789.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "748d4c6efa361081ca4313506677646a635072d33e17db860d7e628e21868bc6",
+      "bytes": 1818584,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_870.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "f3590ab8f2ac3bc9a48126fb1826286b392bb2b242d39c7aec97868dcdf9803d",
+      "bytes": 1051961,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_882.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "643c64aed14cb69e954c2d139c0821175efc1d9641c895656427967562977dd4",
+      "bytes": 972417,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_885.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "312cea85b91184974090a82030310cd86c72edf332b9de22eb8044cc8ee67421",
+      "bytes": 1018149,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_895.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "bce57dad0244143354fb5c7ab956bad9c2893b2d2ead4938f98e200a49ee6845",
+      "bytes": 1061013,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_898.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "0026ecf32e41887f2d4399c2fbf550837ae19396de616f8bdf9b5389524d650a",
+      "bytes": 1009015,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_920.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "db28131d9ea4986646765873fc71689a5bb2f6f309de4bd414572971af361cf1",
+      "bytes": 1204590,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_929.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "f02501468fc7b47622e2c4fdfa62f3bac48f14a398157d09079f6d63b74b8527",
+      "bytes": 1139604,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_931.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "1484a573df16abc2bb37c6a8e0f3f4a039bc802a2f675dae524ddcf3d50e9dff",
+      "bytes": 530539,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_936.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "7aa5dbb5fb93a8721b8ef78ef4eae353cac3ace54fbcc436c17417ac060f507d",
+      "bytes": 985662,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_969.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "da0a83288e86eb1b25b1ad6fb5f91ba825875e2f5c180e49f910f3abea6ee5da",
+      "bytes": 575916,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_974.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "4b18a2d085b2d5fae3ce63d3bc4837c9a492e081fc669b9529d7beb8c9dc7069",
+      "bytes": 592454,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_982.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "9f8c807299e239a7400838db0ea55af60bd592e138ddd06fb2f8fc75dde493b4",
+      "bytes": 792558,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_987.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "08e5f35aac79723d5cef24a92fd959b24a58420f10df0633bfb6f77e1242441d",
+      "bytes": 699488,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_989.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "7e0e138c26cf09b4dc7e37f0ae60fd18dc29f85f2279139c15e48fae204ca7c8",
+      "bytes": 717749,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/resopsus/time_series_all/ResOpsUS_993.csv",
+      "source_doi": "10.5281/zenodo.6612040",
+      "availability": "public_source_record",
+      "public_redistribution_status": "CC BY 4.0. Retrieve from the source record and unpack the daily CSVs into the listed paths.",
+      "sha256": "3230708e245fb1ca36feda3573a017652a97b029b1b1216c704775c4be5c805a",
+      "bytes": 339741,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/water/tables/splits.csv",
+      "source_doi": null,
+      "availability": "bundled_in_archive",
+      "public_redistribution_status": "Redistributable input included in the archive.",
+      "sha256": "37ace3720046f415268c280336dc6603e35fe5c6c94ab54ac5d9168042f058a1",
+      "bytes": 58681,
+      "baseline_status": "verified",
+      "related_doi": "10.5281/zenodo.6612040"
+    },
+    {
+      "logical_path": "inputs/water/tables/dam_mean.csv",
+      "source_doi": null,
+      "availability": "bundled_in_archive",
+      "public_redistribution_status": "Redistributable input included in the archive.",
+      "sha256": "4f2f887bb017afad962eb287490a1e662ea8d871b3f0463f76a29f6eb3dcc4ee",
+      "bytes": 573754,
+      "baseline_status": "verified",
+      "related_doi": "10.5281/zenodo.6612040"
+    },
+    {
+      "logical_path": "inputs/water/tables/dam_year.csv",
+      "source_doi": null,
+      "availability": "bundled_in_archive",
+      "public_redistribution_status": "Redistributable input included in the archive.",
+      "sha256": "2fddb76ee455f4163d5c6e7ff5b00fbd491debeb6b1bbba67efe5e5593394395",
+      "bytes": 8820217,
+      "baseline_status": "verified",
+      "related_doi": "10.5281/zenodo.6612040"
+    },
+    {
+      "logical_path": "inputs/water/tables/annual_cost_schedule.csv",
+      "source_doi": null,
+      "availability": "bundled_in_archive",
+      "public_redistribution_status": "Redistributable input included in the archive.",
+      "sha256": "4ee12c2bced1cb6d7d4b1b19e1ac1b099f035d99d10272c4f1baf0d19db63791",
+      "bytes": 781,
+      "baseline_status": "verified",
+      "related_doi": "10.5281/zenodo.6612040"
+    },
+    {
+      "logical_path": "inputs/water/tables/T_W2_resopsus_scale_and_cvar.csv",
+      "source_doi": null,
+      "availability": "bundled_in_archive",
+      "public_redistribution_status": "Redistributable input included in the archive.",
+      "sha256": "19ebdcaab67a2da5d4683c494f49cc3475a0a9133f475f1e0d3272014caba36b",
+      "bytes": 26998,
+      "baseline_status": "verified",
+      "related_doi": "10.5281/zenodo.6612040"
+    },
+    {
+      "logical_path": "inputs/water/tables/T_W1_resopsus_regime_voi_summary.csv",
+      "source_doi": null,
+      "availability": "bundled_in_archive",
+      "public_redistribution_status": "Redistributable input included in the archive.",
+      "sha256": "e285dc7f5aa286ba146209e0c00a301b8622b0f0ac880a211bcf44fc8be7dd0d",
+      "bytes": 14237,
+      "baseline_status": "verified",
+      "related_doi": "10.5281/zenodo.6612040"
+    },
+    {
+      "logical_path": "inputs/water/tables/W2_noisy5_sensitivity.csv",
+      "source_doi": null,
+      "availability": "bundled_in_archive",
+      "public_redistribution_status": "Redistributable input included in the archive.",
+      "sha256": "65ea676a404a530baed900405e78a7b7b1af5420bc98da7305b42bd835a99ba5",
+      "bytes": 15180,
+      "baseline_status": "verified",
+      "related_doi": "10.5281/zenodo.6612040"
+    },
+    {
+      "logical_path": "inputs/water/tables/T_W3_water_phase_grid.csv",
+      "source_doi": null,
+      "availability": "bundled_in_archive",
+      "public_redistribution_status": "Redistributable input included in the archive.",
+      "sha256": "9908af11a0e528579404050f712d75fb0ad837564a9b7bfd719040568bb38b6e",
+      "bytes": 8322666,
+      "baseline_status": "verified",
+      "related_doi": "10.5281/zenodo.6612040"
+    },
+    {
+      "logical_path": "inputs/water/tables/T_W4_hangzhou_twin_and_arbitration_risk.csv",
+      "source_doi": "10.5281/zenodo.25378971",
+      "availability": "bundled_in_archive",
+      "public_redistribution_status": "Redistributable input included in the archive.",
+      "sha256": "11fb34877d7e2ecdbe455ff7482966973c0bb96adefeb450c5a62b5ba7b30c3e",
+      "bytes": 143031,
+      "baseline_status": "verified",
+      "related_doi": "10.5281/zenodo.6612040"
+    },
+    {
+      "logical_path": "inputs/funnel/tables/water_trends.csv",
+      "source_doi": null,
+      "availability": "bundled_in_archive",
+      "public_redistribution_status": "Redistributable input included in the archive.",
+      "sha256": "7ecdf1eaa9c517a94cac66e95eac6ee1d9a53a0762fc1bfc7eb1ca65bb8bb369",
+      "bytes": 10569,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/funnel/tables/neon_colocated_site_voi.csv",
+      "source_doi": null,
+      "availability": "bundled_in_archive",
+      "public_redistribution_status": "Redistributable input included in the archive.",
+      "sha256": "4c85df821cf8e3df01a7fa743607a6a083e86ab65ddcae287ea1ece265b0e33e",
+      "bytes": 155196,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/funnel/f2_outer_paired_flux395.csv",
+      "source_doi": null,
+      "availability": "bundled_in_archive",
+      "public_redistribution_status": "Redistributable input included in the archive.",
+      "sha256": "02511ba1c6991c45e05b30d58198c5f6e0b2e0d7bb7f979e5da7e148fc717c15",
+      "bytes": 24751,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/funnel/f2_flux395.json",
+      "source_doi": null,
+      "availability": "bundled_in_archive",
+      "public_redistribution_status": "Redistributable input included in the archive.",
+      "sha256": "2c29a749fc07c380179c843f8daa9bc5f2ca9470cbf5296d6751a12539b19028",
+      "bytes": 1407,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/funnel/tables/outer_checks.csv",
+      "source_doi": null,
+      "availability": "bundled_in_archive",
+      "public_redistribution_status": "Redistributable input included in the archive.",
+      "sha256": "fd80e6dc924a6b5b0c952bdd34e769d268eebb5dc90248f8805b5fe9ebe39820",
+      "bytes": 1027,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/neon/strip_predictions.csv",
+      "source_doi": "10.5281/zenodo.25380924",
+      "availability": "bundled_in_archive",
+      "public_redistribution_status": "Redistributable input included in the archive.",
+      "sha256": "abea575e2faca7c12bf14b2b14df553b25c7ae772d6b5d64cc7b513965c006a6",
+      "bytes": 127424,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/neon/subtaskA_unit_loso_424.csv",
+      "source_doi": "10.5281/zenodo.25380924",
+      "availability": "bundled_in_archive",
+      "public_redistribution_status": "Redistributable input included in the archive.",
+      "sha256": "1a88f8e8b1be1a856f275df45462e3faefd0669f6f7c9f9e7ef3a3a662be62f7",
+      "bytes": 3626159,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/neon/mrv_14tech_216designs_matrix.csv",
+      "source_doi": "10.5281/zenodo.25380924",
+      "availability": "bundled_in_archive",
+      "public_redistribution_status": "Redistributable input included in the archive.",
+      "sha256": "ada9218bdd546d7a2d26fbf0e6b86b9d89d9320a86d4e5d5e6af74e00e64c7d0",
+      "bytes": 206120,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/neon/multiscale_smallholder_pooling.csv",
+      "source_doi": "10.5281/zenodo.25380924",
+      "availability": "bundled_in_archive",
+      "public_redistribution_status": "Redistributable input included in the archive.",
+      "sha256": "5c3957151711cc8a59f7f72ed0e3a79ef5ee454cbfc9b78464e3ff0d3c3fb306",
+      "bytes": 1351,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/flux/scenario/tables/OOF_dry_Mg_and_tCO2e.parquet",
+      "source_doi": null,
+      "availability": "bundled_in_archive",
+      "public_redistribution_status": "Redistributable input included in the archive.",
+      "sha256": "cb4a4f72c99f6371cdfd22a6d124914338958a6e2fb0e00afbb576c59e2a147f",
+      "bytes": 8693905,
+      "baseline_status": "verified",
+      "related_doi": "10.5281/zenodo.25381900"
+    },
+    {
+      "logical_path": "inputs/flux/scenario/tables/heldout_decisions.parquet",
+      "source_doi": null,
+      "availability": "bundled_in_archive",
+      "public_redistribution_status": "Redistributable input included in the archive.",
+      "sha256": "a86a24e56b16906d7380844319b1c6b5de6b921f869f436160843b3660c60988",
+      "bytes": 3974720,
+      "baseline_status": "verified",
+      "related_doi": "10.5281/zenodo.25381900"
+    },
+    {
+      "logical_path": "inputs/flux/scenario/tables/T_F1_forest_regime_voi_summary.csv",
+      "source_doi": null,
+      "availability": "bundled_in_archive",
+      "public_redistribution_status": "Redistributable input included in the archive.",
+      "sha256": "57758cf6b261b6befafb6f0b8821cc4170a804d54c064c3261802a255b1f038e",
+      "bytes": 66402,
+      "baseline_status": "verified",
+      "related_doi": "10.5281/zenodo.25381900"
+    },
+    {
+      "logical_path": "inputs/flux/scenario/tables/training_deductions.csv",
+      "source_doi": null,
+      "availability": "bundled_in_archive",
+      "public_redistribution_status": "Redistributable input included in the archive.",
+      "sha256": "9be63b8ddf414e92b32f7fdd3b6d345336df877a5cd753c80afaa735fda8df8c",
+      "bytes": 10326,
+      "baseline_status": "verified",
+      "related_doi": "10.5281/zenodo.25381900"
+    },
+    {
+      "logical_path": "inputs/flux/scenario/tables/T_F3_mortality_tail_cvar_and_s3.csv",
+      "source_doi": null,
+      "availability": "bundled_in_archive",
+      "public_redistribution_status": "Redistributable input included in the archive.",
+      "sha256": "4a8af083f117a568c8aa45d4ab25fc5ab96bcd0550b3db66f20fdfc1126aec6b",
+      "bytes": 19169,
+      "baseline_status": "verified",
+      "related_doi": "10.5281/zenodo.25381900"
+    },
+    {
+      "logical_path": "inputs/flux/results/fold_assignments.parquet",
+      "source_doi": "10.5281/zenodo.25381900",
+      "availability": "bundled_in_archive",
+      "public_redistribution_status": "Redistributable input included in the archive.",
+      "sha256": "6ce7d724ca55b1c8c4d0d2aded67c6caae1707d93789f41dfe7e0e4622d68cde",
+      "bytes": 142362,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/flux/results/signals.csv",
+      "source_doi": "10.5281/zenodo.25381900",
+      "availability": "bundled_in_archive",
+      "public_redistribution_status": "Redistributable input included in the archive.",
+      "sha256": "5ca68b0e22e829a14f8919defc1f77e51275a6c76ca1afd455227b3491d71508",
+      "bytes": 749560,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/flux/results/mrv_pareto_v1_4_0.csv",
+      "source_doi": "10.5281/zenodo.25381900",
+      "availability": "bundled_in_archive",
+      "public_redistribution_status": "Redistributable input included in the archive.",
+      "sha256": "4ea5169c46f517da7ed92fbe3e0dd7dc4375c130afb257d3933a4863549e1099",
+      "bytes": 789,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/flux/oof/v1_4_0_oof_spatial_2deg_exact395.npz",
+      "source_doi": "10.5281/zenodo.25381900",
+      "availability": "bundled_in_archive",
+      "public_redistribution_status": "Redistributable input included in the archive.",
+      "sha256": "11f304cbd1aa5697255c0d8da14d70c1c87910219279a01baf6833ef3b01bc46",
+      "bytes": 6509657,
+      "baseline_status": "verified"
+    },
+    {
+      "logical_path": "inputs/flux/oof/v1_4_0_474k_ladder_oof.parquet",
+      "source_doi": null,
+      "availability": "bundled_in_archive",
+      "public_redistribution_status": "Redistributable input included in the archive.",
+      "sha256": "eca3d3a1172858e21894852ec7d1c796b1a89de0163f6297cb29b1dd245b2a60",
+      "bytes": 27582090,
+      "baseline_status": "verified",
+      "related_doi": "10.5281/zenodo.25381900"
+    },
+    {
+      "logical_path": "inputs/flux/data/gfb3_clean_intervals_2001_2024.parquet",
+      "source_doi": null,
+      "availability": "original_source_access_required",
+      "public_redistribution_status": "The upstream benchmark ZIP omits the raw GFB3 Parquets. The Tier-2B CPU refit uses these Parquets with bundled frozen predictions.",
+      "sha256": "7138bf6c9fd87c89b391fb66d28a6ee82d0c39b1fc0517b5ef5fd068e40bc9e7",
+      "bytes": 9787043,
+      "baseline_status": "verified",
+      "related_doi": "10.5281/zenodo.25381900"
+    },
+    {
+      "logical_path": "inputs/flux/data/gfb3_05deg_annual_cube_2001_2024.parquet",
+      "source_doi": null,
+      "availability": "original_source_access_required",
+      "public_redistribution_status": "The upstream benchmark ZIP omits the raw GFB3 Parquets. The Tier-2B CPU refit uses these Parquets with bundled frozen predictions.",
+      "sha256": "31fd21e6c6890fc21fe5339e7e1c1ce7273cfb67cc4b5272d0e458382e75eb75",
+      "bytes": 6894663,
+      "baseline_status": "verified",
+      "related_doi": "10.5281/zenodo.25381900"
+    },
+    {
+      "logical_path": "inputs/flux/upstream_neural_weights",
+      "source_doi": null,
+      "availability": "original_source_access_required",
+      "public_redistribution_status": "Optional pre-existing neural weight checkpoints are omitted from 10.5281/zenodo.25381900.",
+      "sha256": null,
+      "bytes": null,
+      "baseline_status": "no_baseline_record",
+      "related_doi": "10.5281/zenodo.25381900",
+      "note": "Fresh upstream neural retraining with run_paper11_v1_4_0_unified_retrain.py from 10.5281/zenodo.25381900 initializes new weights from random seeds using only the two raw GFB3 Parquets. Pre-existing weights are needed only for checkpoint resumption or direct frozen-checkpoint inference without retraining. Raw-plot nested CPU refitting uses only the two raw GFB3 Parquets and bundled frozen predictions."
+    }
+  ],
+  "doi_record_metadata": {
+    "10.5281/zenodo.6612040": {
+      "archive_filename": "ResOpsUS 2.zip",
+      "archive_bytes": 307542558,
+      "archive_md5": "d0684cbacf6196c246c73b858ab5b752",
+      "daily_csv_replay_note": "code/simulate_resopsus_settlement.py uses the daily CSVs and bundled split and cost inputs to regenerate dam_year.csv and dam_mean.csv. code/m2_water_detrended_voi.py uses the daily CSVs for trend diagnostics and the settlement tables to regenerate all six M2_*.csv tables."
+    }
+  }
+}
