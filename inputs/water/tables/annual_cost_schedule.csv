@@ -1,0 +1,7 @@
+﻿sensor,name,capex_USD,life_yr,OandM_USD_yr,C_obs_USD_yr,annual_capex_USD,rounding_USD,basis
+W0,Prior_Climatology,0,1.0,0,0,0.0,0.0,Illustrative 2024 USD allocation of scenario bid
+W1,Satellite_Monthly_Storage,0,1.0,2000,2000,0.0,0.0,Illustrative 2024 USD allocation of scenario bid
+W2,Terminal_Monthly_Meter,18000,10.0,1800,3600,1800.0,0.0,Illustrative 2024 USD allocation of scenario bid
+W3,Upstream_Daily_Gauge,32000,15.0,18500,20600,2133.3333333333335,-33.33333333333212,Illustrative 2024 USD allocation of scenario bid
+W4,Terminal_Daily_SmartMeter,48000,10.0,3600,8400,4800.0,0.0,Illustrative 2024 USD allocation of scenario bid
+W5,Joint_Upstream_Terminal_Daily,80000,,22100,29000,6933.333333333334,-33.33333333333576,Illustrative 2024 USD allocation of scenario bid
