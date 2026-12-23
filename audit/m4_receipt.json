@@ -1,0 +1,1205 @@
+{
+  "CU": 0.0,
+  "device": "CPU",
+  "draws": 10000,
+  "seed": 20261221,
+  "sklearn": "1.8.0",
+  "numpy": "2.4.5",
+  "pandas": "3.0.3",
+  "continuity": {
+    "mean_lo_hi_W_T_L": {
+      "all": [
+        0.19054202790575397,
+        -2.345463402966472,
+        2.0930965402102584,
+        359,
+        0,
+        36
+      ],
+      "positive": [
+        1.8030275330389165,
+        1.1207935705520644,
+        2.4646707591285764,
+        343,
+        0,
+        32
+      ],
+      "zero": [
+        -30.043561193341038,
+        -73.23432850055445,
+        3.9906678614398414,
+        16,
+        0,
+        4
+      ]
+    },
+    "paired_max_diff": 1.4210854715202004e-14,
+    "max_abs_diff": 4.597897418356922e-07
+  },
+  "panel": {
+    "rows": 17264,
+    "blocks": 395,
+    "raw_in_cube": 474221,
+    "retained_intervals": 366710,
+    "exact_keys": true,
+    "max_target_diff": 0.0,
+    "features": [
+      "interval_gpp",
+      "pre5_gpp",
+      "interval_npp",
+      "pre5_npp",
+      "interval_vcf",
+      "pre5_vcf",
+      "interval_evi_mean",
+      "pre5_evi_mean",
+      "interval_evi_min",
+      "pre5_evi_min",
+      "interval_ndvi_mean",
+      "pre5_ndvi_mean",
+      "interval_tmean_C",
+      "pre5_tmean_C",
+      "interval_tmax_C",
+      "pre5_tmax_C",
+      "interval_precip_mm",
+      "pre5_precip_mm",
+      "interval_sw_mean",
+      "pre5_sw_mean",
+      "interval_sw_min",
+      "pre5_sw_min",
+      "interval_vpd_mean_kpa",
+      "pre5_vpd_mean_kpa",
+      "interval_vpd_max_kpa",
+      "pre5_vpd_max_kpa",
+      "interval_rad_mj",
+      "pre5_rad_mj",
+      "interval_loss",
+      "pre5_loss",
+      "interval_fire",
+      "pre5_fire",
+      "interval_A00",
+      "interval_A01",
+      "interval_A02",
+      "interval_A03",
+      "interval_A04",
+      "interval_A05",
+      "interval_A06",
+      "interval_A07",
+      "interval_A08",
+      "interval_A09",
+      "interval_A10",
+      "interval_A11",
+      "interval_A12",
+      "interval_A13",
+      "interval_A14",
+      "interval_A15",
+      "interval_A16",
+      "interval_A17",
+      "interval_A18",
+      "interval_A19",
+      "interval_A20",
+      "interval_A21",
+      "interval_A22",
+      "interval_A23",
+      "interval_A24",
+      "interval_A25",
+      "interval_A26",
+      "interval_A27",
+      "interval_A28",
+      "interval_A29",
+      "interval_A30",
+      "interval_A31",
+      "interval_A32",
+      "interval_A33",
+      "interval_A34",
+      "interval_A35",
+      "interval_A36",
+      "interval_A37",
+      "interval_A38",
+      "interval_A39",
+      "interval_A40",
+      "interval_A41",
+      "interval_A42",
+      "interval_A43",
+      "interval_A44",
+      "interval_A45",
+      "interval_A46",
+      "interval_A47",
+      "interval_A48",
+      "interval_A49",
+      "interval_A50",
+      "interval_A51",
+      "interval_A52",
+      "interval_A53",
+      "interval_A54",
+      "interval_A55",
+      "interval_A56",
+      "interval_A57",
+      "interval_A58",
+      "interval_A59",
+      "interval_A60",
+      "interval_A61",
+      "interval_A62",
+      "interval_A63",
+      "elev_m",
+      "slope_deg",
+      "treecover2000",
+      "dY"
+    ],
+    "AE_years": [
+      2017,
+      2021
+    ],
+    "AE_rows": 5972,
+    "AE_time_varying_cells": 4209
+  },
+  "nested": {
+    "exclusion_sets_refit_twice": 15,
+    "exclusion_sets": [
+      {
+        "excluded_folds": [
+          0
+        ],
+        "max_abs_prediction_drift": 0.0
+      },
+      {
+        "excluded_folds": [
+          1
+        ],
+        "max_abs_prediction_drift": 0.0
+      },
+      {
+        "excluded_folds": [
+          2
+        ],
+        "max_abs_prediction_drift": 0.0
+      },
+      {
+        "excluded_folds": [
+          3
+        ],
+        "max_abs_prediction_drift": 0.0
+      },
+      {
+        "excluded_folds": [
+          4
+        ],
+        "max_abs_prediction_drift": 0.0
+      },
+      {
+        "excluded_folds": [
+          0,
+          1
+        ],
+        "max_abs_prediction_drift": 0.0
+      },
+      {
+        "excluded_folds": [
+          0,
+          2
+        ],
+        "max_abs_prediction_drift": 0.0
+      },
+      {
+        "excluded_folds": [
+          0,
+          3
+        ],
+        "max_abs_prediction_drift": 0.0
+      },
+      {
+        "excluded_folds": [
+          0,
+          4
+        ],
+        "max_abs_prediction_drift": 0.0
+      },
+      {
+        "excluded_folds": [
+          1,
+          2
+        ],
+        "max_abs_prediction_drift": 0.0
+      },
+      {
+        "excluded_folds": [
+          1,
+          3
+        ],
+        "max_abs_prediction_drift": 0.0
+      },
+      {
+        "excluded_folds": [
+          1,
+          4
+        ],
+        "max_abs_prediction_drift": 0.0
+      },
+      {
+        "excluded_folds": [
+          2,
+          3
+        ],
+        "max_abs_prediction_drift": 0.0
+      },
+      {
+        "excluded_folds": [
+          2,
+          4
+        ],
+        "max_abs_prediction_drift": 0.0
+      },
+      {
+        "excluded_folds": [
+          3,
+          4
+        ],
+        "max_abs_prediction_drift": 0.0
+      }
+    ],
+    "max_abs_permuted_prediction_drift": 0.0,
+    "outer": 5,
+    "inner_leave_one_other_fold_out": 4,
+    "base": "Raw interval targets and annual covariates only. Outer test forecasts exclude k. Inner training forecasts exclude k and j. No transfer of fitted parameters.",
+    "controls": "Nested F1 uses an interval satellite ridge proxy. F2 deduction uses a direct net RidgeCV proxy. The anchor is interval MSE from inner forecasts. F0 uses training continent means. F5 sigma is 0.62. P4 uses frozen controls and ladder.",
+    "dispersion": "Population SD over three matched bootstrap draws for HGBR and Ridge. Ridge point forecasts use the full training subset at each split.",
+    "timing": "Averages weighted by fraction of intervals covering each year, (floor(t1),t2] and five years through floor(t1). Bands inside interval only. No coordinate inputs. Geography only for splits, jurisdictional priors and variograms. Spatial retrospective design assumes signals available before procurement."
+  },
+  "flips": [
+    {
+      "model": "P4",
+      "accounting": "signed",
+      "fold": 0,
+      "decisions": 237,
+      "drifted": 0,
+      "max_score_drift": 0.0
+    },
+    {
+      "model": "P4",
+      "accounting": "issued",
+      "fold": 0,
+      "decisions": 237,
+      "drifted": 0,
+      "max_score_drift": 0.0
+    },
+    {
+      "model": "P4",
+      "accounting": "signed",
+      "fold": 1,
+      "decisions": 237,
+      "drifted": 0,
+      "max_score_drift": 0.0
+    },
+    {
+      "model": "P4",
+      "accounting": "issued",
+      "fold": 1,
+      "decisions": 237,
+      "drifted": 0,
+      "max_score_drift": 0.0
+    },
+    {
+      "model": "P4",
+      "accounting": "signed",
+      "fold": 2,
+      "decisions": 237,
+      "drifted": 0,
+      "max_score_drift": 0.0
+    },
+    {
+      "model": "P4",
+      "accounting": "issued",
+      "fold": 2,
+      "decisions": 237,
+      "drifted": 0,
+      "max_score_drift": 0.0
+    },
+    {
+      "model": "P4",
+      "accounting": "signed",
+      "fold": 3,
+      "decisions": 237,
+      "drifted": 0,
+      "max_score_drift": 0.0
+    },
+    {
+      "model": "P4",
+      "accounting": "issued",
+      "fold": 3,
+      "decisions": 237,
+      "drifted": 0,
+      "max_score_drift": 0.0
+    },
+    {
+      "model": "P4",
+      "accounting": "signed",
+      "fold": 4,
+      "decisions": 237,
+      "drifted": 0,
+      "max_score_drift": 0.0
+    },
+    {
+      "model": "P4",
+      "accounting": "issued",
+      "fold": 4,
+      "decisions": 237,
+      "drifted": 0,
+      "max_score_drift": 0.0
+    },
+    {
+      "model": "Nested_HGBR",
+      "accounting": "signed",
+      "fold": 0,
+      "decisions": 237,
+      "drifted": 0,
+      "max_score_drift": 0.0
+    },
+    {
+      "model": "Nested_HGBR",
+      "accounting": "issued",
+      "fold": 0,
+      "decisions": 237,
+      "drifted": 0,
+      "max_score_drift": 0.0
+    },
+    {
+      "model": "Nested_HGBR",
+      "accounting": "signed",
+      "fold": 1,
+      "decisions": 237,
+      "drifted": 0,
+      "max_score_drift": 0.0
+    },
+    {
+      "model": "Nested_HGBR",
+      "accounting": "issued",
+      "fold": 1,
+      "decisions": 237,
+      "drifted": 0,
+      "max_score_drift": 0.0
+    },
+    {
+      "model": "Nested_HGBR",
+      "accounting": "signed",
+      "fold": 2,
+      "decisions": 237,
+      "drifted": 0,
+      "max_score_drift": 0.0
+    },
+    {
+      "model": "Nested_HGBR",
+      "accounting": "issued",
+      "fold": 2,
+      "decisions": 237,
+      "drifted": 0,
+      "max_score_drift": 0.0
+    },
+    {
+      "model": "Nested_HGBR",
+      "accounting": "signed",
+      "fold": 3,
+      "decisions": 237,
+      "drifted": 0,
+      "max_score_drift": 0.0
+    },
+    {
+      "model": "Nested_HGBR",
+      "accounting": "issued",
+      "fold": 3,
+      "decisions": 237,
+      "drifted": 0,
+      "max_score_drift": 0.0
+    },
+    {
+      "model": "Nested_HGBR",
+      "accounting": "signed",
+      "fold": 4,
+      "decisions": 237,
+      "drifted": 0,
+      "max_score_drift": 0.0
+    },
+    {
+      "model": "Nested_HGBR",
+      "accounting": "issued",
+      "fold": 4,
+      "decisions": 237,
+      "drifted": 0,
+      "max_score_drift": 0.0
+    },
+    {
+      "model": "Nested_Ridge",
+      "accounting": "signed",
+      "fold": 0,
+      "decisions": 237,
+      "drifted": 0,
+      "max_score_drift": 0.0
+    },
+    {
+      "model": "Nested_Ridge",
+      "accounting": "issued",
+      "fold": 0,
+      "decisions": 237,
+      "drifted": 0,
+      "max_score_drift": 0.0
+    },
+    {
+      "model": "Nested_Ridge",
+      "accounting": "signed",
+      "fold": 1,
+      "decisions": 237,
+      "drifted": 0,
+      "max_score_drift": 0.0
+    },
+    {
+      "model": "Nested_Ridge",
+      "accounting": "issued",
+      "fold": 1,
+      "decisions": 237,
+      "drifted": 0,
+      "max_score_drift": 0.0
+    },
+    {
+      "model": "Nested_Ridge",
+      "accounting": "signed",
+      "fold": 2,
+      "decisions": 237,
+      "drifted": 0,
+      "max_score_drift": 0.0
+    },
+    {
+      "model": "Nested_Ridge",
+      "accounting": "issued",
+      "fold": 2,
+      "decisions": 237,
+      "drifted": 0,
+      "max_score_drift": 0.0
+    },
+    {
+      "model": "Nested_Ridge",
+      "accounting": "signed",
+      "fold": 3,
+      "decisions": 237,
+      "drifted": 0,
+      "max_score_drift": 0.0
+    },
+    {
+      "model": "Nested_Ridge",
+      "accounting": "issued",
+      "fold": 3,
+      "decisions": 237,
+      "drifted": 0,
+      "max_score_drift": 0.0
+    },
+    {
+      "model": "Nested_Ridge",
+      "accounting": "signed",
+      "fold": 4,
+      "decisions": 237,
+      "drifted": 0,
+      "max_score_drift": 0.0
+    },
+    {
+      "model": "Nested_Ridge",
+      "accounting": "issued",
+      "fold": 4,
+      "decisions": 237,
+      "drifted": 0,
+      "max_score_drift": 0.0
+    }
+  ],
+  "max_action_diff": 0.0,
+  "max_deduction_diff": 5.684341886080802e-14,
+  "screener": {
+    "P4": {
+      "predicted_zero": 6,
+      "TP": 2,
+      "FP": 4,
+      "FN": 18,
+      "precision": 0.3333333333333333,
+      "recall": 0.1,
+      "AUROC": 0.8992
+    },
+    "Nested_HGBR": {
+      "predicted_zero": 7,
+      "TP": 3,
+      "FP": 4,
+      "FN": 17,
+      "precision": 0.42857142857142855,
+      "recall": 0.15,
+      "AUROC": 0.8784000000000001
+    },
+    "Nested_Ridge": {
+      "predicted_zero": 6,
+      "TP": 3,
+      "FP": 3,
+      "FN": 17,
+      "precision": 0.5,
+      "recall": 0.15,
+      "AUROC": 0.9004000000000001
+    }
+  },
+  "P4_regime_max_abs_diff": 1.007549599307822e-11,
+  "P4_reference_tail_max_abs_diff": 9.094947017729282e-13,
+  "within_accounting": [
+    {
+      "model": "P4",
+      "accounting": "signed",
+      "stratum": "all",
+      "regime": "joint",
+      "blocks": 395,
+      "abstain_count": 125,
+      "predicted_zero": 6,
+      "TP": 2,
+      "FP": 4,
+      "FN": 18,
+      "precision": 0.3333333333333333,
+      "recall": 0.1,
+      "AUROC": 0.8992,
+      "unit": "points",
+      "router": "Router_With_Abstain",
+      "comparator": "F4",
+      "router_loss": 77.20704193923201,
+      "comparator_loss": 79.65674845910327,
+      "wins": 328,
+      "ties": 0,
+      "losses": 67,
+      "gain": 2.44970651987125,
+      "lo": 0.1893807291451055,
+      "hi": 4.518544873353888
+    },
+    {
+      "model": "P4",
+      "accounting": "signed",
+      "stratum": "zero",
+      "regime": "joint",
+      "blocks": 20,
+      "abstain_count": 21,
+      "predicted_zero": 6,
+      "TP": 2,
+      "FP": 4,
+      "FN": 18,
+      "precision": 0.3333333333333333,
+      "recall": 0.1,
+      "AUROC": 0.8992,
+      "unit": "points",
+      "router": "Router_With_Abstain",
+      "comparator": "Router_No_Abstain",
+      "router_loss": 60.429526776927545,
+      "comparator_loss": 60.51037802901995,
+      "wins": 13,
+      "ties": 7,
+      "losses": 0,
+      "gain": 0.08085125209239377,
+      "lo": 0.030408861331577865,
+      "hi": 0.141100339850326
+    },
+    {
+      "model": "P4",
+      "accounting": "issued",
+      "stratum": "all",
+      "regime": "joint",
+      "blocks": 395,
+      "abstain_count": 125,
+      "predicted_zero": 6,
+      "TP": 2,
+      "FP": 4,
+      "FN": 18,
+      "precision": 0.3333333333333333,
+      "recall": 0.1,
+      "AUROC": 0.8992,
+      "unit": "points",
+      "router": "Router_With_Abstain",
+      "comparator": "F4",
+      "router_loss": 75.84220731600821,
+      "comparator_loss": 80.45414233637906,
+      "wins": 326,
+      "ties": 0,
+      "losses": 69,
+      "gain": 4.611935020370858,
+      "lo": 2.073962820986399,
+      "hi": 7.071209128643802
+    },
+    {
+      "model": "P4",
+      "accounting": "issued",
+      "stratum": "zero",
+      "regime": "joint",
+      "blocks": 20,
+      "abstain_count": 21,
+      "predicted_zero": 6,
+      "TP": 2,
+      "FP": 4,
+      "FN": 18,
+      "precision": 0.3333333333333333,
+      "recall": 0.1,
+      "AUROC": 0.8992,
+      "unit": "points",
+      "router": "Router_With_Abstain",
+      "comparator": "Router_No_Abstain",
+      "router_loss": 45.49891182888935,
+      "comparator_loss": 45.674957455662444,
+      "wins": 13,
+      "ties": 7,
+      "losses": 0,
+      "gain": 0.1760456267731017,
+      "lo": 0.09386425066281244,
+      "hi": 0.2670667536343959
+    },
+    {
+      "model": "Nested_HGBR",
+      "accounting": "signed",
+      "stratum": "all",
+      "regime": "joint",
+      "blocks": 395,
+      "abstain_count": 144,
+      "predicted_zero": 7,
+      "TP": 3,
+      "FP": 4,
+      "FN": 17,
+      "precision": 0.42857142857142855,
+      "recall": 0.15,
+      "AUROC": 0.8784000000000001,
+      "unit": "points",
+      "router": "Router_With_Abstain",
+      "comparator": "F4",
+      "router_loss": 80.62595285168561,
+      "comparator_loss": 85.32305434316658,
+      "wins": 314,
+      "ties": 0,
+      "losses": 81,
+      "gain": 4.697101491480967,
+      "lo": 2.0829758939291185,
+      "hi": 7.206585033965491
+    },
+    {
+      "model": "Nested_HGBR",
+      "accounting": "signed",
+      "stratum": "zero",
+      "regime": "joint",
+      "blocks": 20,
+      "abstain_count": 20,
+      "predicted_zero": 7,
+      "TP": 3,
+      "FP": 4,
+      "FN": 17,
+      "precision": 0.42857142857142855,
+      "recall": 0.15,
+      "AUROC": 0.8784000000000001,
+      "unit": "points",
+      "router": "Router_With_Abstain",
+      "comparator": "Router_No_Abstain",
+      "router_loss": 61.84335191199506,
+      "comparator_loss": 61.90807683170442,
+      "wins": 14,
+      "ties": 6,
+      "losses": 0,
+      "gain": 0.06472491970935143,
+      "lo": 0.029701852808481297,
+      "hi": 0.1039131847715877
+    },
+    {
+      "model": "Nested_HGBR",
+      "accounting": "issued",
+      "stratum": "all",
+      "regime": "joint",
+      "blocks": 395,
+      "abstain_count": 144,
+      "predicted_zero": 7,
+      "TP": 3,
+      "FP": 4,
+      "FN": 17,
+      "precision": 0.42857142857142855,
+      "recall": 0.15,
+      "AUROC": 0.8784000000000001,
+      "unit": "points",
+      "router": "Router_With_Abstain",
+      "comparator": "F4",
+      "router_loss": 79.88564540543643,
+      "comparator_loss": 87.2779523196588,
+      "wins": 318,
+      "ties": 0,
+      "losses": 77,
+      "gain": 7.392306914222347,
+      "lo": 4.299353778314765,
+      "hi": 10.410723703274432
+    },
+    {
+      "model": "Nested_HGBR",
+      "accounting": "issued",
+      "stratum": "zero",
+      "regime": "joint",
+      "blocks": 20,
+      "abstain_count": 20,
+      "predicted_zero": 7,
+      "TP": 3,
+      "FP": 4,
+      "FN": 17,
+      "precision": 0.42857142857142855,
+      "recall": 0.15,
+      "AUROC": 0.8784000000000001,
+      "unit": "points",
+      "router": "Router_With_Abstain",
+      "comparator": "Router_No_Abstain",
+      "router_loss": 54.81261053021981,
+      "comparator_loss": 54.9691856690725,
+      "wins": 14,
+      "ties": 6,
+      "losses": 0,
+      "gain": 0.15657513885268975,
+      "lo": 0.09031236183394081,
+      "hi": 0.22919925759244658
+    },
+    {
+      "model": "Nested_Ridge",
+      "accounting": "signed",
+      "stratum": "all",
+      "regime": "joint",
+      "blocks": 395,
+      "abstain_count": 163,
+      "predicted_zero": 6,
+      "TP": 3,
+      "FP": 3,
+      "FN": 17,
+      "precision": 0.5,
+      "recall": 0.15,
+      "AUROC": 0.9004000000000001,
+      "unit": "points",
+      "router": "Router_With_Abstain",
+      "comparator": "F4",
+      "router_loss": 86.12765035685351,
+      "comparator_loss": 87.11255779195179,
+      "wins": 288,
+      "ties": 0,
+      "losses": 107,
+      "gain": 0.9849074350982919,
+      "lo": -1.9470694612735426,
+      "hi": 3.734739185317464
+    },
+    {
+      "model": "Nested_Ridge",
+      "accounting": "signed",
+      "stratum": "zero",
+      "regime": "joint",
+      "blocks": 20,
+      "abstain_count": 26,
+      "predicted_zero": 6,
+      "TP": 3,
+      "FP": 3,
+      "FN": 17,
+      "precision": 0.5,
+      "recall": 0.15,
+      "AUROC": 0.9004000000000001,
+      "unit": "points",
+      "router": "Router_With_Abstain",
+      "comparator": "Router_No_Abstain",
+      "router_loss": 77.53738583516783,
+      "comparator_loss": 77.65141012934203,
+      "wins": 15,
+      "ties": 5,
+      "losses": 0,
+      "gain": 0.1140242941742055,
+      "lo": 0.05031057908354189,
+      "hi": 0.1844421375459905
+    },
+    {
+      "model": "Nested_Ridge",
+      "accounting": "issued",
+      "stratum": "all",
+      "regime": "joint",
+      "blocks": 395,
+      "abstain_count": 163,
+      "predicted_zero": 6,
+      "TP": 3,
+      "FP": 3,
+      "FN": 17,
+      "precision": 0.5,
+      "recall": 0.15,
+      "AUROC": 0.9004000000000001,
+      "unit": "points",
+      "router": "Router_With_Abstain",
+      "comparator": "F4",
+      "router_loss": 84.8012969128429,
+      "comparator_loss": 88.2540574729336,
+      "wins": 291,
+      "ties": 0,
+      "losses": 104,
+      "gain": 3.4527605600907103,
+      "lo": 0.3117929292068707,
+      "hi": 6.463353027432544
+    },
+    {
+      "model": "Nested_Ridge",
+      "accounting": "issued",
+      "stratum": "zero",
+      "regime": "joint",
+      "blocks": 20,
+      "abstain_count": 26,
+      "predicted_zero": 6,
+      "TP": 3,
+      "FP": 3,
+      "FN": 17,
+      "precision": 0.5,
+      "recall": 0.15,
+      "AUROC": 0.9004000000000001,
+      "unit": "points",
+      "router": "Router_With_Abstain",
+      "comparator": "Router_No_Abstain",
+      "router_loss": 57.50036324011643,
+      "comparator_loss": 57.68912170059307,
+      "wins": 15,
+      "ties": 5,
+      "losses": 0,
+      "gain": 0.188758460476634,
+      "lo": 0.08942198106262038,
+      "hi": 0.29662008053210587
+    },
+    {
+      "model": "P4",
+      "accounting": "signed",
+      "stratum": "all",
+      "regime": "joint",
+      "blocks": 395,
+      "abstain_count": 0,
+      "predicted_zero": 6,
+      "TP": 2,
+      "FP": 4,
+      "FN": 18,
+      "precision": 0.3333333333333333,
+      "recall": 0.1,
+      "AUROC": 0.8992,
+      "unit": "points",
+      "router": "Router_No_Abstain",
+      "comparator": "F4",
+      "router_loss": 77.24555827448422,
+      "comparator_loss": 79.65674845910327,
+      "wins": 326,
+      "ties": 0,
+      "losses": 69,
+      "gain": 2.411190184619024,
+      "lo": 0.15874288913919404,
+      "hi": 4.49130956625461
+    },
+    {
+      "model": "P4",
+      "accounting": "signed",
+      "stratum": "all",
+      "regime": "joint",
+      "blocks": 395,
+      "abstain_count": 0,
+      "predicted_zero": 6,
+      "TP": 2,
+      "FP": 4,
+      "FN": 18,
+      "precision": 0.3333333333333333,
+      "recall": 0.1,
+      "AUROC": 0.8992,
+      "unit": "points",
+      "router": "Legacy_Forced_Entry",
+      "comparator": "F4",
+      "router_loss": 79.4662064311975,
+      "comparator_loss": 79.65674845910327,
+      "wins": 359,
+      "ties": 0,
+      "losses": 36,
+      "gain": 0.19054202790575456,
+      "lo": -2.3454634029664727,
+      "hi": 2.093096540210259
+    },
+    {
+      "model": "P4",
+      "accounting": "issued",
+      "stratum": "all",
+      "regime": "joint",
+      "blocks": 395,
+      "abstain_count": 0,
+      "predicted_zero": 6,
+      "TP": 2,
+      "FP": 4,
+      "FN": 18,
+      "precision": 0.3333333333333333,
+      "recall": 0.1,
+      "AUROC": 0.8992,
+      "unit": "points",
+      "router": "Router_No_Abstain",
+      "comparator": "F4",
+      "router_loss": 75.8888585772195,
+      "comparator_loss": 80.45414233637906,
+      "wins": 324,
+      "ties": 0,
+      "losses": 71,
+      "gain": 4.565283759159555,
+      "lo": 2.03550930512274,
+      "hi": 7.033378981021282
+    },
+    {
+      "model": "P4",
+      "accounting": "issued",
+      "stratum": "all",
+      "regime": "joint",
+      "blocks": 395,
+      "abstain_count": 0,
+      "predicted_zero": 6,
+      "TP": 2,
+      "FP": 4,
+      "FN": 18,
+      "precision": 0.3333333333333333,
+      "recall": 0.1,
+      "AUROC": 0.8992,
+      "unit": "points",
+      "router": "Legacy_Forced_Entry",
+      "comparator": "F4",
+      "router_loss": 80.68112037156726,
+      "comparator_loss": 80.45414233637906,
+      "wins": 359,
+      "ties": 0,
+      "losses": 36,
+      "gain": -0.2269780351881919,
+      "lo": -3.596756106575646,
+      "hi": 2.097048468022362
+    },
+    {
+      "model": "Nested_HGBR",
+      "accounting": "signed",
+      "stratum": "all",
+      "regime": "joint",
+      "blocks": 395,
+      "abstain_count": 0,
+      "predicted_zero": 7,
+      "TP": 3,
+      "FP": 4,
+      "FN": 17,
+      "precision": 0.42857142857142855,
+      "recall": 0.15,
+      "AUROC": 0.8784000000000001,
+      "unit": "points",
+      "router": "Router_No_Abstain",
+      "comparator": "F4",
+      "router_loss": 80.70847348977244,
+      "comparator_loss": 85.32305434316658,
+      "wins": 313,
+      "ties": 0,
+      "losses": 82,
+      "gain": 4.614580853394121,
+      "lo": 1.97029751855984,
+      "hi": 7.135000620598983
+    },
+    {
+      "model": "Nested_HGBR",
+      "accounting": "issued",
+      "stratum": "all",
+      "regime": "joint",
+      "blocks": 395,
+      "abstain_count": 0,
+      "predicted_zero": 7,
+      "TP": 3,
+      "FP": 4,
+      "FN": 17,
+      "precision": 0.42857142857142855,
+      "recall": 0.15,
+      "AUROC": 0.8784000000000001,
+      "unit": "points",
+      "router": "Router_No_Abstain",
+      "comparator": "F4",
+      "router_loss": 79.97640395335513,
+      "comparator_loss": 87.2779523196588,
+      "wins": 317,
+      "ties": 0,
+      "losses": 78,
+      "gain": 7.301548366303652,
+      "lo": 4.222689846755867,
+      "hi": 10.322140437188114
+    },
+    {
+      "model": "Nested_Ridge",
+      "accounting": "signed",
+      "stratum": "all",
+      "regime": "joint",
+      "blocks": 395,
+      "abstain_count": 0,
+      "predicted_zero": 6,
+      "TP": 3,
+      "FP": 3,
+      "FN": 17,
+      "precision": 0.5,
+      "recall": 0.15,
+      "AUROC": 0.9004000000000001,
+      "unit": "points",
+      "router": "Router_No_Abstain",
+      "comparator": "F4",
+      "router_loss": 85.85728751756403,
+      "comparator_loss": 87.11255779195179,
+      "wins": 288,
+      "ties": 0,
+      "losses": 107,
+      "gain": 1.2552702743877528,
+      "lo": -1.665865735917336,
+      "hi": 4.00397108990815
+    },
+    {
+      "model": "Nested_Ridge",
+      "accounting": "issued",
+      "stratum": "all",
+      "regime": "joint",
+      "blocks": 395,
+      "abstain_count": 0,
+      "predicted_zero": 6,
+      "TP": 3,
+      "FP": 3,
+      "FN": 17,
+      "precision": 0.5,
+      "recall": 0.15,
+      "AUROC": 0.9004000000000001,
+      "unit": "points",
+      "router": "Router_No_Abstain",
+      "comparator": "F4",
+      "router_loss": 84.5374566110892,
+      "comparator_loss": 88.2540574729336,
+      "wins": 291,
+      "ties": 0,
+      "losses": 104,
+      "gain": 3.716600861844407,
+      "lo": 0.5869118667406775,
+      "hi": 6.7363834985062505
+    }
+  ],
+  "P4_F4_static_dominance": [
+    {
+      "conformal_lambda": 0.5,
+      "static_haircut": 0.6,
+      "conformal_revenue": 13.977874420667407,
+      "conformal_risk": 122.61670385965361,
+      "static_revenue": 15.829239140847386,
+      "static_risk": 120.87483212230184
+    },
+    {
+      "conformal_lambda": 0.6,
+      "static_haircut": 0.7,
+      "conformal_revenue": 10.929296243260401,
+      "conformal_risk": 100.20819519980373,
+      "static_revenue": 11.629027359096863,
+      "static_risk": 89.46912799462051
+    },
+    {
+      "conformal_lambda": 0.8,
+      "static_haircut": 0.8,
+      "conformal_revenue": 6.5857298508990345,
+      "conformal_risk": 62.333643154969735,
+      "static_revenue": 7.314668137412475,
+      "static_risk": 58.96492109543298
+    }
+  ],
+  "pooled_F3": [
+    {
+      "model": "P4",
+      "regime": "R_F2",
+      "window": "inclusive",
+      "n": 11165,
+      "blocks": 346,
+      "retention_pct": 13.892685987960974,
+      "ENGS": 15.59249279409874
+    },
+    {
+      "model": "P4",
+      "regime": "R_F3",
+      "window": "full",
+      "n": 17264,
+      "blocks": 395,
+      "retention_pct": 3.40899678276204,
+      "ENGS": -0.33353506611766415
+    },
+    {
+      "model": "Nested_HGBR",
+      "regime": "R_F2",
+      "window": "inclusive",
+      "n": 11165,
+      "blocks": 346,
+      "retention_pct": 0.0,
+      "ENGS": -2.4799999999999995
+    },
+    {
+      "model": "Nested_HGBR",
+      "regime": "R_F3",
+      "window": "full",
+      "n": 17264,
+      "blocks": 395,
+      "retention_pct": 0.0,
+      "ENGS": -2.4799999999999995
+    },
+    {
+      "model": "Nested_Ridge",
+      "regime": "R_F2",
+      "window": "inclusive",
+      "n": 11165,
+      "blocks": 346,
+      "retention_pct": 0.0,
+      "ENGS": -2.4799999999999995
+    },
+    {
+      "model": "Nested_Ridge",
+      "regime": "R_F3",
+      "window": "full",
+      "n": 17264,
+      "blocks": 395,
+      "retention_pct": 0.0,
+      "ENGS": -2.4799999999999995
+    }
+  ],
+  "matched_witness": {
+    "rows": 16170,
+    "sha256": "41da4e495fab336a14ab32ac66047a000af65ffe1e2ade9dc9090ac3bda5c41b"
+  },
+  "outputs": {
+    "M4_flux395_abstention_router_summary.csv": {
+      "rows": 1080,
+      "sha256": "ab2011c27c3be833065aad388cc5a0cc7edc0386c10154e3cdbddc660f3e138f"
+    },
+    "M4_flux395_block_decisions.csv": {
+      "rows": 7110,
+      "sha256": "89070f9923aa513508d4890623f830970cdbbb8c6426991eee121f5cb85cc4cf"
+    },
+    "M4_abstention_value_decomposition.csv": {
+      "rows": 72,
+      "sha256": "fceaae425efccb8756cadb9c909c06d5588bb45f06c127e5d09a7ef2703534de"
+    },
+    "M4_nested_cpu_refit_comparison.csv": {
+      "rows": 6,
+      "sha256": "f53635d8d7b233ecd6ff502fda736707d89b25fca12ab87cad5a47c4407b34b3"
+    },
+    "M4_nested_cpu_regime_voi.csv": {
+      "rows": 252,
+      "sha256": "a2f791eead88f4b869139f22e919640717f24e40b52a08219e41369d4693ea30"
+    },
+    "M4_conformal_s3_pareto_frontier.csv": {
+      "rows": 294,
+      "sha256": "8777320359273232b62b0b8343c221b51ef71bc9364220182543bc91c555beaa"
+    },
+    "M4_all_revenue_vs_tail_risk.csv": {
+      "rows": 138,
+      "sha256": "6b7b2eb2ea6d31b73031925429526082c2383860e1656d679a1b4a5e9749e383"
+    },
+    "M4_matched_population_contract_decomposition.csv": {
+      "rows": 42,
+      "sha256": "fd3eac9369ef5521f0a6e1cc0a472e313ab971dd9114ee04a64fdac5aed5a974"
+    },
+    "M4_smallholder_pooling_verified.csv": {
+      "rows": 144,
+      "sha256": "ad3fef0089008e64bbae22cb2570686adab8feae72430ba671f7e62f379df13e"
+    },
+    "M4_fold_calibration.csv": {
+      "rows": 180,
+      "sha256": "fb830866a43658290d47113c87ef2daefd183477816ed6358368a97566e91b04"
+    }
+  },
+  "script_sha256": "8f878e4e1cada4ee1f190b36a9aeab461367854323e7c5840eab48b152df6576",
+  "finite_outputs": true,
+  "interpretation": {
+    "P4": "Conditional frozen forecast replay. Permutation tests cannot establish independence of historical upstream training.",
+    "normalization": "100 times block loss divided by the original six-tier mean within regime. Positive gain favors router. Equal weights across blocks and regimes. USD per hectare per year. F1 pools positive rows and F2 averages positive rows. Empty positive sets incur fees only.",
+    "design": "Logistic threshold 0.5 for diagnostics. Expected USD minimization uses class-conditional ridge risk plus fees and the common signed source term. Fixed7 and Fixed6 minimize training mean normalized loss jointly across regimes. F4 is the literal benchmark. Equal weights are lotteries.",
+    "source": "Signed R_F3 adds 62.5 times negative net magnitude to every nonnegative action, even abstention. Issued-only abstention pays only 25 times positive net. Signed and issued ENGS vs same-policy F0 therefore coincide.",
+    "intervals": "Paired percentile bootstrap on fixed cross-fitted outcomes. Router draws blocks within stratum. Legacy joint all-block points use original random.Random draws and sorted indices 250 and 9749 in both conventions. Tail draws 194 whole blocks, all draws 395. Upstream tail check separately draws 395. CVaR uses fractional worst 5% mass.",
+    "matched": "Full window, issued accounting, ENGS vs same-policy F0. Filter before pooling. ART pools within block after clipping the target at zero. VM uses area-specific deductions. Landscape-year means and paired margins resample the 375 or 395 represented blocks. Original regime rows retain their 395-block bootstrap.",
+    "tail": "issued_CVaR95 uses issued clawback. total_CVaR95 includes under-crediting and signed deficit. signed_clawback_CVaR95 isolates signed clawback. Fees enter revenue and mean loss. Reductions are unbuffered minus buffered. Pareto flags maximize revenue or ENGS and minimize corresponding CVaR within model and cohort. Ridge has endpoint diagnostics only.",
+    "pooling": "Conditional on contiguous homogeneous projects with R_nt <= 1. No parcel-level gate observations. Cycle cost divided by five differs from portfolio fees. Cash and ENGS are separate tests."
+  },
+  "packaged_script_sha256": "e5ce00a72c51bac4c891418f7cd13b6685aff0ad4a6b27d44124813531bb1ad4"
+}
